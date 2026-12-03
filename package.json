@@ -1,0 +1,17 @@
+{
+  "name": "metro-gadgetz-storefront",
+  "private": true,
+  "version": "1.0.0",
+  "description": "Metro Gadgetz Dark-Themed Apple Accessories Storefront (React + GSAP + Cloudflare Pages)",
+  "workspaces": [
+    "packages/*",
+    "apps/*"
+  ],
+  "scripts": {
+    "build": "npm run build --workspaces --if-present",
+    "dev": "npm run dev --workspace=@commerce/storefront-apple-accessories"
+  },
+  "devDependencies": {
+    "typescript": "^5.8.2"
+  }
+}
