@@ -670,7 +670,7 @@ export function App() {
         }}
       >
         <div className="dialog-head">
-          <h1 id="bag-title">Your Bag ({totalBagCount})</h1>
+          <h2 id="bag-title">Your Bag ({totalBagCount})</h2>
           <button type="button" className="btn btn-ghost btn-sm" onClick={closeBag}>
             Close
           </button>
@@ -783,7 +783,7 @@ export function App() {
         {completedOrder ? (
           <div>
             <div className="dialog-head">
-              <h1 id="checkout-title">Order {completedOrder.orderNumber}</h1>
+              <h2 id="checkout-title">Order {completedOrder.orderNumber}</h2>
               <button type="button" className="btn btn-ghost btn-sm" onClick={closeCheckout}>
                 Close
               </button>
@@ -822,7 +822,7 @@ export function App() {
         ) : paymentAttempt ? (
           <div>
             <div className="dialog-head">
-              <h1 id="checkout-title">Complete Payment</h1>
+              <h2 id="checkout-title">Complete Payment</h2>
               <button type="button" className="btn btn-ghost btn-sm" onClick={closeCheckout}>
                 Close
               </button>
@@ -856,7 +856,7 @@ export function App() {
         ) : (
           <form onSubmit={handlePlaceOrder}>
             <div className="dialog-head">
-              <h1 id="checkout-title">Checkout</h1>
+              <h2 id="checkout-title">Checkout</h2>
               <button type="button" className="btn btn-ghost btn-sm" onClick={closeCheckout}>
                 Close
               </button>
